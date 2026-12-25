@@ -24,6 +24,10 @@ This paper proposes a unified framework for skeleton-based human action understa
 This paper is the first work that studies unified skeleton-based human action recognition from heterogeneous skeletons.
 ![unified heterogeneous skeleton-based action recognition](images/cvpr25.png)
 
+# [GenPrior: Unleashing Text-to-Motion Generative Priors for Zero-Shot Skeleton-based Action Recognition](https://arxiv.org/pdf/2608.02236), ACMMM, 2026
+This paper is the first framework that exploits text-to-motion generative priors for action recognition, compensating for the lack of structural motion information in conventional text-derived prototypes.
+![GenPrior for zero-shot skeleton-based action recognition](images/ScreenShot_2026-12-25_201739_884.png)
+
 If you find these works useful, please cite them:
 ```
 @inproceedings{wang2017modeling,

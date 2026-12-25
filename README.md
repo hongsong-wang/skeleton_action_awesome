@@ -1,5 +1,5 @@
 #  [Awesome Skeleton-Based Human Action Recognition/Understanding](https://hongsong-wang.github.io/skeleton_action_awesome/)
-Representive papers of our groups for skeleton-based human action understanding
+Representive papers of our groups for skeleton-based human action understanding. For more works, please refer to [Motion Intelligence Lab](https://hongsong-wang.github.io/Motion-Intelligence-Lab/).
 
 # [Modeling Temporal Dynamics and Spatial Configurations of Actions Using Two-Stream Recurrent Neural Networks](https://github.com/hongsong-wang/skeleton_action_awesome/blob/main/Modeling%20Temporal%20Dynamics%20and%20Spatial%20Configurations%20of%20Actions%20Using%20Two-Stream%20Recurrent%20Neural%20Networks.pdf), CVPR, 2017
 This is the first two-stream framework for modeling human temporal dynamics and spatial configurations. The proposed two-stream paradigm has been widely adopted in designing networks for skeleton-based human action recognition in this field, e.g., the two-stream Transformer-based networks.
